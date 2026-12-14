@@ -1,0 +1,6 @@
+fastapi[standard]
+uvicorn
+streamlit
+requests
+pymongo
+pillow

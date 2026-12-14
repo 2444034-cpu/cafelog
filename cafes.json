@@ -1,0 +1,1674 @@
+[
+  {
+    "cafe_id": 1,
+    "name": "플루밍",
+    "area": "연남동",
+    "styles": [
+      "파스텔·동화풍",
+      "키치·포토스팟"
+    ],
+    "mood": "파스텔, 동화풍",
+    "purposes": [
+      "사진",
+      "디저트"
+    ],
+    "menu": "엔젤 롤케이크, 머랭롤, 멜론소다",
+    "price": 8800,
+    "price_note": "8,800원 · 카카오맵 메뉴 기준 (디저트)",
+    "features": "평일 12:00–19:30 / 주말 12:00–20:00, 주차 불가",
+    "address": "서울 마포구 연남로13길 9 1층",
+    "image": "images/01.jpg",
+    "style_guessed": false,
+    "map_url": "https://place.map.kakao.com/1715663913"
+  },
+  {
+    "cafe_id": 2,
+    "name": "코리코카페 연남점",
+    "area": "연남동",
+    "styles": [
+      "빈티지·레트로",
+      "캐릭터·테마"
+    ],
+    "mood": "지브리 테마, 빈티지",
+    "purposes": [
+      "사진",
+      "디저트"
+    ],
+    "menu": "캐릭터 디저트",
+    "price": 19800,
+    "price_note": "19,800원 · 카카오맵 메뉴 기준 (디저트)",
+    "features": "마녀 배달부 키키 공식 테마, 굿즈, 10:00–19:00",
+    "address": "서울 마포구 성미산로 165-7",
+    "image": "images/02.jpg",
+    "style_guessed": false,
+    "map_url": "https://place.map.kakao.com/1752364878"
+  },
+  {
+    "cafe_id": 3,
+    "name": "아네모네시 케이크 연남",
+    "area": "연남동",
+    "styles": [
+      "파스텔·동화풍"
+    ],
+    "mood": "핀터레스트 감성",
+    "purposes": [
+      "사진",
+      "디저트"
+    ],
+    "menu": "조각 케이크",
+    "price": 7000,
+    "price_note": "7,000원 · 메뉴 정보 없음 (평균 디저트 가격으로 추정)",
+    "features": "화요일 휴무",
+    "address": "서울 마포구 동교로 212-22 1층",
+    "image": "images/03.jpg",
+    "style_guessed": false,
+    "map_url": "https://place.map.kakao.com/652469496"
+  },
+  {
+    "cafe_id": 4,
+    "name": "애몽",
+    "area": "연남동",
+    "styles": [
+      "키치·포토스팟"
+    ],
+    "mood": "아기자기",
+    "purposes": [
+      "사진",
+      "디저트"
+    ],
+    "menu": "",
+    "price": 8500,
+    "price_note": "8,500원 · 카카오맵 메뉴 기준 (음료 가격으로 추정)",
+    "features": "13:00–21:00, 화요일 휴무",
+    "address": "서울 마포구 연남로3길 13 2층",
+    "image": "images/04.jpg",
+    "style_guessed": false,
+    "map_url": "https://place.map.kakao.com/1833669475"
+  },
+  {
+    "cafe_id": 5,
+    "name": "포뇨솜 베이킹 연남",
+    "area": "연남동",
+    "styles": [
+      "파스텔·동화풍"
+    ],
+    "mood": "파스텔, 귀여운",
+    "purposes": [
+      "사진",
+      "디저트"
+    ],
+    "menu": "귀여운 케이크·구움과자",
+    "price": 7000,
+    "price_note": "7,000원 · 메뉴 정보 없음 (평균 디저트 가격으로 추정)",
+    "features": "",
+    "address": "서울 마포구 동교로 260 3층",
+    "image": "images/05.jpg",
+    "style_guessed": false,
+    "map_url": "https://place.map.kakao.com/813852623"
+  },
+  {
+    "cafe_id": 6,
+    "name": "쿄이",
+    "area": "연남동",
+    "styles": [
+      "키치·포토스팟"
+    ],
+    "mood": "키치, 포토스팟",
+    "purposes": [
+      "사진",
+      "디저트"
+    ],
+    "menu": "I Heart U, 쿄이라떼",
+    "price": 7000,
+    "price_note": "7,000원 · 메뉴 정보 없음 (평균 디저트 가격으로 추정)",
+    "features": "포토스팟 있음",
+    "address": "서울 마포구 동교로 262 5층",
+    "image": "images/06.jpg",
+    "style_guessed": false,
+    "map_url": "https://place.map.kakao.com/2002365427"
+  },
+  {
+    "cafe_id": 7,
+    "name": "삡삡",
+    "area": "연남동",
+    "styles": [
+      "빈티지·레트로"
+    ],
+    "mood": "빈티지, 아기자기",
+    "purposes": [
+      "사진",
+      "디저트"
+    ],
+    "menu": "레몬코코넛 컵케이크, 말차크림빙수",
+    "price": 8900,
+    "price_note": "8,900원 · 카카오맵 메뉴 기준 (디저트)",
+    "features": "11:30–21:40, 파티용 케이크 현장 구매",
+    "address": "서울 마포구 동교로32길 16 1층",
+    "image": "images/07.jpg",
+    "style_guessed": false,
+    "map_url": "https://place.map.kakao.com/1045658545"
+  },
+  {
+    "cafe_id": 8,
+    "name": "위드위시",
+    "area": "연남동",
+    "styles": [
+      "키치·포토스팟"
+    ],
+    "mood": "키치, 인형",
+    "purposes": [
+      "사진",
+      "디저트"
+    ],
+    "menu": "딸기 푸딩 파르페, 피치소다",
+    "price": 7000,
+    "price_note": "7,000원 · 메뉴 정보 없음 (평균 디저트 가격으로 추정)",
+    "features": "13:00–20:00, 월요일 휴무",
+    "address": "서울 마포구 연남동 390-35",
+    "image": "images/08.jpg",
+    "style_guessed": false,
+    "map_url": "https://map.kakao.com/link/search/%EC%9C%84%EB%93%9C%EC%9C%84%EC%8B%9C%20%EC%97%B0%EB%82%A8%EB%8F%99"
+  },
+  {
+    "cafe_id": 9,
+    "name": "온뒤",
+    "area": "연남동",
+    "styles": [
+      "아늑한·우드톤"
+    ],
+    "mood": "아늑한",
+    "purposes": [
+      "디저트"
+    ],
+    "menu": "딸기 크림치즈 머랭롤",
+    "price": 9000,
+    "price_note": "9,000원 · 카카오맵 메뉴 기준 (디저트)",
+    "features": "가게 강아지",
+    "address": "서울 마포구 연남로3길 13",
+    "image": "images/09.jpg",
+    "style_guessed": false,
+    "map_url": "https://place.map.kakao.com/740719848"
+  },
+  {
+    "cafe_id": 10,
+    "name": "에브리데이해피벌스데이",
+    "area": "연남동",
+    "styles": [
+      "캐릭터·테마"
+    ],
+    "mood": "생일 컨셉",
+    "purposes": [
+      "사진",
+      "디저트"
+    ],
+    "menu": "케이크",
+    "price": 7000,
+    "price_note": "7,000원 · 메뉴 정보 없음 (평균 디저트 가격으로 추정)",
+    "features": "홍대입구역 3번 출구",
+    "address": "서울 마포구 연남동 227-2",
+    "image": "images/10.jpg",
+    "style_guessed": false,
+    "map_url": "https://place.map.kakao.com/1815158162"
+  },
+  {
+    "cafe_id": 11,
+    "name": "누크녹 연남점",
+    "area": "연남동",
+    "styles": [
+      "키치·포토스팟"
+    ],
+    "mood": "감각적 인테리어",
+    "purposes": [
+      "사진",
+      "디저트"
+    ],
+    "menu": "디저트",
+    "price": 9000,
+    "price_note": "9,000원 · 카카오맵 메뉴 기준 (디저트)",
+    "features": "홍대입구역 3번 출구",
+    "address": "",
+    "image": "images/11.jpg",
+    "style_guessed": false,
+    "map_url": "https://place.map.kakao.com/1173719600"
+  },
+  {
+    "cafe_id": 12,
+    "name": "바나나하루키 연남",
+    "area": "연남동",
+    "styles": [
+      "아늑한·우드톤"
+    ],
+    "mood": "",
+    "purposes": [
+      "디저트"
+    ],
+    "menu": "다양한 케이크",
+    "price": 7500,
+    "price_note": "7,500원 · 카카오맵 메뉴 기준 (음료 가격으로 추정)",
+    "features": "홍대입구역 3번 출구",
+    "address": "",
+    "image": "images/12.jpg",
+    "style_guessed": true,
+    "map_url": "https://place.map.kakao.com/1816340565"
+  },
+  {
+    "cafe_id": 13,
+    "name": "동동찻집",
+    "area": "연남동",
+    "styles": [
+      "동양풍",
+      "통창·뷰"
+    ],
+    "mood": "일본 다실, 루프탑",
+    "purposes": [
+      "조용",
+      "사진"
+    ],
+    "menu": "차",
+    "price": 7500,
+    "price_note": "7,500원 · 카카오맵 메뉴 기준 (디저트)",
+    "features": "루프탑",
+    "address": "",
+    "image": "images/13.jpg",
+    "style_guessed": false,
+    "map_url": "https://place.map.kakao.com/1269050664"
+  },
+  {
+    "cafe_id": 14,
+    "name": "코이크",
+    "area": "연남동",
+    "styles": [
+      "키치·포토스팟"
+    ],
+    "mood": "귀여운",
+    "purposes": [
+      "사진",
+      "디저트"
+    ],
+    "menu": "바나나 푸딩",
+    "price": 7500,
+    "price_note": "7,500원 · 카카오맵 메뉴 기준 (음료 가격으로 추정)",
+    "features": "",
+    "address": "서울 마포구 연남동 255-23",
+    "image": "images/14.jpg",
+    "style_guessed": false,
+    "map_url": "https://place.map.kakao.com/727239043"
+  },
+  {
+    "cafe_id": 15,
+    "name": "osds 파르크",
+    "area": "연남동",
+    "styles": [
+      "통창·뷰"
+    ],
+    "mood": "통창",
+    "purposes": [
+      "사진",
+      "디저트"
+    ],
+    "menu": "보늬밤케이크, 강아지 쿠키, 밤크림라떼",
+    "price": 7000,
+    "price_note": "7,000원 · 메뉴 정보 없음 (평균 디저트 가격으로 추정)",
+    "features": "통창 뷰",
+    "address": "서울 마포구 성미산로29길 12",
+    "image": "images/15.jpg",
+    "style_guessed": false,
+    "map_url": "https://map.kakao.com/link/search/osds%20%ED%8C%8C%EB%A5%B4%ED%81%AC%20%EC%97%B0%EB%82%A8%EB%8F%99"
+  },
+  {
+    "cafe_id": 16,
+    "name": "낫네임옛",
+    "area": "연남동",
+    "styles": [
+      "아늑한·우드톤"
+    ],
+    "mood": "크리스마스 감성",
+    "purposes": [
+      "디저트",
+      "작업"
+    ],
+    "menu": "딸기 레어치즈케이크, 딸기 피스타치오",
+    "price": 6000,
+    "price_note": "6,000원 · 카카오맵 메뉴 기준 (디저트)",
+    "features": "상주견, 2층 작업 가능, 08:00–20:00",
+    "address": "서울 마포구 성미산로22길 23 1·2층",
+    "image": "images/16.jpg",
+    "style_guessed": false,
+    "map_url": "https://place.map.kakao.com/432946441"
+  },
+  {
+    "cafe_id": 17,
+    "name": "파티세리 레정스",
+    "area": "연남동",
+    "styles": [
+      "클래식·유럽풍"
+    ],
+    "mood": "파티세리",
+    "purposes": [
+      "디저트"
+    ],
+    "menu": "타르트, 프레지에",
+    "price": 7000,
+    "price_note": "7,000원 · 메뉴 정보 없음 (평균 디저트 가격으로 추정)",
+    "features": "12:00–20:00 (금·토 ~21:00), 예약 가능",
+    "address": "서울 마포구 동교로 248 2층",
+    "image": "images/17.jpg",
+    "style_guessed": false,
+    "map_url": "https://place.map.kakao.com/822622554"
+  },
+  {
+    "cafe_id": 18,
+    "name": "터틀힙 연남",
+    "area": "연남동",
+    "styles": [
+      "아늑한·우드톤"
+    ],
+    "mood": "",
+    "purposes": [
+      "디저트"
+    ],
+    "menu": "",
+    "price": 7000,
+    "price_note": "7,000원 · 메뉴 정보 없음 (평균 디저트 가격으로 추정)",
+    "features": "12:00–21:00",
+    "address": "서울 마포구 연남로1길 44 1층",
+    "image": "images/18.jpg",
+    "style_guessed": true,
+    "map_url": "https://place.map.kakao.com/1254879622"
+  },
+  {
+    "cafe_id": 19,
+    "name": "그리즈",
+    "area": "연남동",
+    "styles": [
+      "아늑한·우드톤"
+    ],
+    "mood": "",
+    "purposes": [
+      "디저트"
+    ],
+    "menu": "",
+    "price": 8300,
+    "price_note": "8,300원 · 카카오맵 메뉴 기준 (디저트)",
+    "features": "11:00–22:00",
+    "address": "서울 마포구 성미산로17길 46 1층",
+    "image": "images/19.jpg",
+    "style_guessed": true,
+    "map_url": "https://place.map.kakao.com/1737129875"
+  },
+  {
+    "cafe_id": 20,
+    "name": "앤티크커피 연남점",
+    "area": "연남동",
+    "styles": [
+      "빈티지·레트로",
+      "클래식·유럽풍"
+    ],
+    "mood": "앤티크",
+    "purposes": [
+      "디저트"
+    ],
+    "menu": "케이크",
+    "price": 7500,
+    "price_note": "7,500원 · 카카오맵 메뉴 기준 (음료 가격으로 추정)",
+    "features": "10:00–22:00, 주차 불가",
+    "address": "서울 마포구 연희로 25-1 1층",
+    "image": "images/20.jpg",
+    "style_guessed": false,
+    "map_url": "https://place.map.kakao.com/1868341857"
+  },
+  {
+    "cafe_id": 21,
+    "name": "피오니 홍대점",
+    "area": "홍대",
+    "styles": [
+      "파스텔·동화풍"
+    ],
+    "mood": "딸기 케이크 맛집",
+    "purposes": [
+      "디저트",
+      "대화"
+    ],
+    "menu": "딸기 생크림 케이크, 홀케이크",
+    "price": 15000,
+    "price_note": "15,000원 · 카카오맵 메뉴 기준 (디저트)",
+    "features": "딸기 케이크로 유명한 홍대 대표 디저트 카페",
+    "address": "서울 마포구 독막로7길 51 1층",
+    "image": "images/21.jpg",
+    "style_guessed": false,
+    "map_url": "https://place.map.kakao.com/26235884"
+  },
+  {
+    "cafe_id": 22,
+    "name": "카페 레이어드 연남점",
+    "area": "연남동",
+    "styles": [
+      "클래식·유럽풍"
+    ],
+    "mood": "영국풍, 벽돌",
+    "purposes": [
+      "사진",
+      "디저트"
+    ],
+    "menu": "스콘, 케이크",
+    "price": 7000,
+    "price_note": "7,000원 · 메뉴 정보 없음 (평균 디저트 가격으로 추정)",
+    "features": "",
+    "address": "서울 마포구 성미산로 161-4",
+    "image": "images/22.jpg",
+    "style_guessed": false,
+    "map_url": "https://map.kakao.com/link/search/%EC%B9%B4%ED%8E%98%20%EB%A0%88%EC%9D%B4%EC%96%B4%EB%93%9C%20%EC%97%B0%EB%82%A8%EC%A0%90%20%EC%97%B0%EB%82%A8%EB%8F%99"
+  },
+  {
+    "cafe_id": 23,
+    "name": "디어다온",
+    "area": "연남동",
+    "styles": [
+      "파스텔·동화풍"
+    ],
+    "mood": "",
+    "purposes": [
+      "디저트"
+    ],
+    "menu": "생딸기요거트푸딩",
+    "price": 5500,
+    "price_note": "5,500원 · 카카오맵 메뉴 기준 (디저트)",
+    "features": "",
+    "address": "서울 마포구 동교로38길 33-9",
+    "image": "images/23.jpg",
+    "style_guessed": true,
+    "map_url": "https://place.map.kakao.com/852364123"
+  },
+  {
+    "cafe_id": 24,
+    "name": "잼잼",
+    "area": "연남동",
+    "styles": [
+      "키치·포토스팟"
+    ],
+    "mood": "",
+    "purposes": [
+      "디저트"
+    ],
+    "menu": "두바이 쫀득쿠키",
+    "price": 7000,
+    "price_note": "7,000원 · 메뉴 정보 없음 (평균 디저트 가격으로 추정)",
+    "features": "",
+    "address": "서울 마포구 성미산로29길 24 지하1층",
+    "image": "images/24.jpg",
+    "style_guessed": true,
+    "map_url": "https://place.map.kakao.com/96028225"
+  },
+  {
+    "cafe_id": 25,
+    "name": "세빠띠",
+    "area": "연남동",
+    "styles": [
+      "클래식·유럽풍"
+    ],
+    "mood": "프랑스 감성",
+    "purposes": [
+      "디저트",
+      "조용"
+    ],
+    "menu": "무스, 휘낭시에",
+    "price": 7000,
+    "price_note": "7,000원 · 메뉴 정보 없음 (평균 디저트 가격으로 추정)",
+    "features": "한적한 골목",
+    "address": "",
+    "image": "images/25.jpg",
+    "style_guessed": false,
+    "map_url": "https://map.kakao.com/link/search/%EC%84%B8%EB%B9%A0%EB%9D%A0%20%EC%97%B0%EB%82%A8%EB%8F%99"
+  },
+  {
+    "cafe_id": 26,
+    "name": "코코로카라",
+    "area": "연남동",
+    "styles": [
+      "키치·포토스팟",
+      "캐릭터·테마"
+    ],
+    "mood": "아기자기, 캐릭터",
+    "purposes": [
+      "사진",
+      "디저트"
+    ],
+    "menu": "캐릭터 푸딩, 컵 디저트",
+    "price": 6800,
+    "price_note": "6,800원 · 카카오맵 메뉴 기준 (디저트)",
+    "features": "프랑스 골목 콘셉트 간판, 캐릭터 소품",
+    "address": "서울 마포구 연남로1길 41 1층",
+    "image": "images/26.jpg",
+    "style_guessed": false,
+    "map_url": "https://place.map.kakao.com/149766335"
+  },
+  {
+    "cafe_id": 27,
+    "name": "카페 드 몽슈슈 연남점",
+    "area": "연남동",
+    "styles": [
+      "클래식·유럽풍"
+    ],
+    "mood": "",
+    "purposes": [
+      "디저트"
+    ],
+    "menu": "도지마롤",
+    "price": 7000,
+    "price_note": "7,000원 · 메뉴 정보 없음 (평균 디저트 가격으로 추정)",
+    "features": "",
+    "address": "",
+    "image": "images/27.jpg",
+    "style_guessed": false,
+    "map_url": "https://map.kakao.com/link/search/%EC%B9%B4%ED%8E%98%20%EB%93%9C%20%EB%AA%BD%EC%8A%88%EC%8A%88%20%EC%97%B0%EB%82%A8%EC%A0%90%20%EC%97%B0%EB%82%A8%EB%8F%99"
+  },
+  {
+    "cafe_id": 28,
+    "name": "얼스어스",
+    "area": "연남동",
+    "styles": [
+      "아늑한·우드톤"
+    ],
+    "mood": "친환경",
+    "purposes": [
+      "디저트"
+    ],
+    "menu": "무화과 케이크",
+    "price": 9000,
+    "price_note": "9,000원 · 카카오맵 메뉴 기준 (디저트)",
+    "features": "일회용품 없음",
+    "address": "서울 마포구 성미산로 150",
+    "image": "images/28.jpg",
+    "style_guessed": true,
+    "map_url": "https://place.map.kakao.com/111850276"
+  },
+  {
+    "cafe_id": 29,
+    "name": "한촉 연남",
+    "area": "연남동",
+    "styles": [
+      "통창·뷰"
+    ],
+    "mood": "모던, 미니멀",
+    "purposes": [
+      "디저트"
+    ],
+    "menu": "봉봉 쇼콜라, 초콜릿 선물 박스",
+    "price": 7000,
+    "price_note": "7,000원 · 메뉴 정보 없음 (평균 디저트 가격으로 추정)",
+    "features": "수제 초콜릿 전문, 선물 포장",
+    "address": "서울 마포구 연남로3길 10 1층 101호",
+    "image": "images/29.jpg",
+    "style_guessed": false,
+    "map_url": "https://place.map.kakao.com/1343183372"
+  },
+  {
+    "cafe_id": 30,
+    "name": "라프하우스",
+    "area": "홍대",
+    "styles": [
+      "통창·뷰"
+    ],
+    "mood": "",
+    "purposes": [
+      "디저트"
+    ],
+    "menu": "딸기 파블로바",
+    "price": 11000,
+    "price_note": "11,000원 · 카카오맵 메뉴 기준 (디저트)",
+    "features": "창가 자리",
+    "address": "서울 마포구 동교로32길 10",
+    "image": "images/30.jpg",
+    "style_guessed": true,
+    "map_url": "https://place.map.kakao.com/675120268"
+  },
+  {
+    "cafe_id": 31,
+    "name": "모코모코",
+    "area": "홍대",
+    "styles": [
+      "키치·포토스팟"
+    ],
+    "mood": "귀여운",
+    "purposes": [
+      "사진",
+      "디저트"
+    ],
+    "menu": "",
+    "price": 7000,
+    "price_note": "7,000원 · 메뉴 정보 없음 (평균 디저트 가격으로 추정)",
+    "features": "",
+    "address": "서울 마포구 서교동 333-6",
+    "image": "images/31.jpg",
+    "style_guessed": false,
+    "map_url": "https://map.kakao.com/link/search/%EB%AA%A8%EC%BD%94%EB%AA%A8%EC%BD%94%20%ED%99%8D%EB%8C%80"
+  },
+  {
+    "cafe_id": 32,
+    "name": "냥과자점",
+    "area": "홍대",
+    "styles": [
+      "캐릭터·테마"
+    ],
+    "mood": "고양이 컨셉",
+    "purposes": [
+      "사진",
+      "디저트"
+    ],
+    "menu": "",
+    "price": 10000,
+    "price_note": "10,000원 · 카카오맵 메뉴 기준 (디저트)",
+    "features": "",
+    "address": "서울 마포구 서교동 328-11",
+    "image": "images/32.jpg",
+    "style_guessed": false,
+    "map_url": "https://place.map.kakao.com/1471855132"
+  },
+  {
+    "cafe_id": 33,
+    "name": "구우움",
+    "area": "홍대",
+    "styles": [
+      "동양풍",
+      "아늑한·우드톤"
+    ],
+    "mood": "일본 가정집",
+    "purposes": [
+      "디저트",
+      "대화"
+    ],
+    "menu": "큐브식빵, 얼그레이 밀크티",
+    "price": 4300,
+    "price_note": "4,300원 · 카카오맵 메뉴 기준 (디저트)",
+    "features": "자리 많은 편",
+    "address": "서울 마포구 동교동 158-10",
+    "image": "images/33.jpg",
+    "style_guessed": false,
+    "map_url": "https://place.map.kakao.com/1665871730"
+  },
+  {
+    "cafe_id": 34,
+    "name": "유어데이",
+    "area": "홍대",
+    "styles": [
+      "파스텔·동화풍"
+    ],
+    "mood": "레터링 케이크",
+    "purposes": [
+      "디저트"
+    ],
+    "menu": "다이어리 케이크, 망고산도",
+    "price": 6700,
+    "price_note": "6,700원 · 카카오맵 메뉴 기준 (디저트)",
+    "features": "상수·홍대",
+    "address": "서울 마포구 상수동 314-8",
+    "image": "images/34.jpg",
+    "style_guessed": false,
+    "map_url": "https://place.map.kakao.com/1528275236"
+  },
+  {
+    "cafe_id": 35,
+    "name": "신이도가",
+    "area": "홍대",
+    "styles": [
+      "동양풍",
+      "통창·뷰"
+    ],
+    "mood": "한옥",
+    "purposes": [
+      "사진"
+    ],
+    "menu": "흑임자라떼",
+    "price": 7000,
+    "price_note": "7,000원 · 메뉴 정보 없음 (평균 디저트 가격으로 추정)",
+    "features": "한옥 정원",
+    "address": "서울 마포구 잔다리로 20-12",
+    "image": "images/35.jpg",
+    "style_guessed": false,
+    "map_url": "https://place.map.kakao.com/1469850424"
+  },
+  {
+    "cafe_id": 36,
+    "name": "인마이룸",
+    "area": "연희동",
+    "styles": [
+      "파스텔·동화풍"
+    ],
+    "mood": "핑크, 아늑한",
+    "purposes": [
+      "사진",
+      "디저트"
+    ],
+    "menu": "",
+    "price": 9500,
+    "price_note": "9,500원 · 카카오맵 메뉴 기준 (디저트)",
+    "features": "핑크 소파",
+    "address": "서울 마포구 연희로1길 29 2층",
+    "image": "images/36.jpg",
+    "style_guessed": false,
+    "map_url": "https://place.map.kakao.com/1952172646"
+  },
+  {
+    "cafe_id": 37,
+    "name": "소요하우스",
+    "area": "연희동",
+    "styles": [
+      "파스텔·동화풍"
+    ],
+    "mood": "아기자기, 꽃",
+    "purposes": [
+      "디저트",
+      "조용"
+    ],
+    "menu": "계절과일 케이크, 후르츠 롤",
+    "price": 6500,
+    "price_note": "6,500원 · 카카오맵 메뉴 기준 (음료 가격으로 추정)",
+    "features": "평일 12:00–19:00 / 주말 12:00–22:00",
+    "address": "서울 서대문구 신촌로1길 7 1층",
+    "image": "images/37.jpg",
+    "style_guessed": false,
+    "map_url": "https://place.map.kakao.com/367506969"
+  },
+  {
+    "cafe_id": 38,
+    "name": "콩트",
+    "area": "연희동",
+    "styles": [
+      "아늑한·우드톤"
+    ],
+    "mood": "",
+    "purposes": [
+      "디저트"
+    ],
+    "menu": "",
+    "price": 7000,
+    "price_note": "7,000원 · 메뉴 정보 없음 (평균 디저트 가격으로 추정)",
+    "features": "12:00–18:00, 화요일 휴무",
+    "address": "서울 서대문구 연희로2길 14",
+    "image": "images/38.jpg",
+    "style_guessed": true,
+    "map_url": "https://place.map.kakao.com/1259941414"
+  },
+  {
+    "cafe_id": 39,
+    "name": "앙베어베이크",
+    "area": "연남동",
+    "styles": [
+      "통창·뷰"
+    ],
+    "mood": "통창, 초록 뷰",
+    "purposes": [
+      "사진",
+      "디저트"
+    ],
+    "menu": "하트 롤케이크, 젤라또 파르페, 에그스콘",
+    "price": 9000,
+    "price_note": "9,000원 · 카카오맵 메뉴 기준 (디저트)",
+    "features": "글루텐프리 디저트, 11:00–21:00",
+    "address": "서울 마포구 성미산로29길 14 2층",
+    "image": "images/39.jpg",
+    "style_guessed": false,
+    "map_url": "https://place.map.kakao.com/1955824187"
+  },
+  {
+    "cafe_id": 40,
+    "name": "라즈베리헤븐",
+    "area": "연남동",
+    "styles": [
+      "키치·포토스팟"
+    ],
+    "mood": "리본, 키치",
+    "purposes": [
+      "사진",
+      "디저트"
+    ],
+    "menu": "",
+    "price": 7000,
+    "price_note": "7,000원 · 메뉴 정보 없음 (평균 디저트 가격으로 추정)",
+    "features": "",
+    "address": "",
+    "image": "images/40.jpg",
+    "style_guessed": false,
+    "map_url": "https://place.map.kakao.com/53629595"
+  },
+  {
+    "cafe_id": 41,
+    "name": "연베이크샵",
+    "area": "연남동",
+    "styles": [
+      "아늑한·우드톤",
+      "캐릭터·테마"
+    ],
+    "mood": "우드톤, 루프탑",
+    "purposes": [
+      "사진",
+      "디저트"
+    ],
+    "menu": "눌레포트(고양이 프렌치토스트), 바나나푸딩",
+    "price": 7000,
+    "price_note": "7,000원 · 메뉴 정보 없음 (평균 디저트 가격으로 추정)",
+    "features": "루프탑 아기 고양이, 9:00–20:00, 월요일 휴무",
+    "address": "서울 마포구 성미산로 172 2층",
+    "image": "images/41.jpg",
+    "style_guessed": false,
+    "map_url": "https://place.map.kakao.com/1518304694"
+  },
+  {
+    "cafe_id": 42,
+    "name": "osds 연남",
+    "area": "연남동",
+    "styles": [
+      "키치·포토스팟"
+    ],
+    "mood": "귀여운",
+    "purposes": [
+      "사진",
+      "디저트"
+    ],
+    "menu": "행운케이크, 딸기소르베",
+    "price": 7000,
+    "price_note": "7,000원 · 메뉴 정보 없음 (평균 디저트 가격으로 추정)",
+    "features": "",
+    "address": "서울 마포구 연남동 515-1",
+    "image": "images/42.jpg",
+    "style_guessed": false,
+    "map_url": "https://map.kakao.com/link/search/osds%20%EC%97%B0%EB%82%A8%20%EC%97%B0%EB%82%A8%EB%8F%99"
+  },
+  {
+    "cafe_id": 43,
+    "name": "차니베어스테이션",
+    "area": "홍대",
+    "styles": [
+      "캐릭터·테마"
+    ],
+    "mood": "곰돌이 캐릭터",
+    "purposes": [
+      "사진",
+      "디저트"
+    ],
+    "menu": "곰돌이 파르페",
+    "price": 6500,
+    "price_note": "6,500원 · 카카오맵 메뉴 기준 (디저트)",
+    "features": "",
+    "address": "서울 마포구 동교로46길 42-4",
+    "image": "images/43.jpg",
+    "style_guessed": false,
+    "map_url": "https://place.map.kakao.com/270534775"
+  },
+  {
+    "cafe_id": 44,
+    "name": "주디마리",
+    "area": "홍대",
+    "styles": [
+      "캐릭터·테마"
+    ],
+    "mood": "캐릭터",
+    "purposes": [
+      "사진",
+      "디저트"
+    ],
+    "menu": "캐릭터 푸딩, 푸딩 파르페",
+    "price": 7000,
+    "price_note": "7,000원 · 메뉴 정보 없음 (평균 디저트 가격으로 추정)",
+    "features": "",
+    "address": "서울 마포구 홍익로5안길 63",
+    "image": "images/44.jpg",
+    "style_guessed": false,
+    "map_url": "https://place.map.kakao.com/484244880"
+  },
+  {
+    "cafe_id": 45,
+    "name": "모멘트커피",
+    "area": "홍대",
+    "styles": [
+      "아늑한·우드톤"
+    ],
+    "mood": "아기자기",
+    "purposes": [
+      "디저트"
+    ],
+    "menu": "야끼빵 세트",
+    "price": 7000,
+    "price_note": "7,000원 · 메뉴 정보 없음 (평균 디저트 가격으로 추정)",
+    "features": "",
+    "address": "서울 마포구 동교동 203-30",
+    "image": "images/45.jpg",
+    "style_guessed": false,
+    "map_url": "https://place.map.kakao.com/2040780653"
+  },
+  {
+    "cafe_id": 46,
+    "name": "낭만한도초과",
+    "area": "연희동",
+    "styles": [
+      "파스텔·동화풍"
+    ],
+    "mood": "아기자기",
+    "purposes": [
+      "디저트"
+    ],
+    "menu": "도쿄롤, 레몬소르베",
+    "price": 7000,
+    "price_note": "7,000원 · 메뉴 정보 없음 (평균 디저트 가격으로 추정)",
+    "features": "",
+    "address": "서울 서대문구 연희동 128-30",
+    "image": "images/46.jpg",
+    "style_guessed": true,
+    "map_url": "https://place.map.kakao.com/403880967"
+  },
+  {
+    "cafe_id": 47,
+    "name": "때때",
+    "area": "연희동",
+    "styles": [
+      "아늑한·우드톤"
+    ],
+    "mood": "아늑한",
+    "purposes": [
+      "조용",
+      "작업",
+      "디저트"
+    ],
+    "menu": "포도수플레롤케이크",
+    "price": 7000,
+    "price_note": "7,000원 · 메뉴 정보 없음 (평균 디저트 가격으로 추정)",
+    "features": "작고 조용함",
+    "address": "서울 서대문구 연희맛로 38 1층",
+    "image": "images/47.jpg",
+    "style_guessed": false,
+    "map_url": "https://place.map.kakao.com/1049940065"
+  },
+  {
+    "cafe_id": 48,
+    "name": "랩트",
+    "area": "연희동",
+    "styles": [
+      "키치·포토스팟"
+    ],
+    "mood": "독특한 의자, 포인트 컬러",
+    "purposes": [
+      "조용",
+      "디저트"
+    ],
+    "menu": "초코베리롤, 밤잼우유",
+    "price": 7000,
+    "price_note": "7,000원 · 메뉴 정보 없음 (평균 디저트 가격으로 추정)",
+    "features": "평일 10:00–18:00 / 주말 10:00–19:00",
+    "address": "서울 서대문구 연희로11길 51 1층",
+    "image": "images/48.jpg",
+    "style_guessed": true,
+    "map_url": "https://map.kakao.com/link/search/%EB%9E%A9%ED%8A%B8%20%EC%97%B0%ED%9D%AC%EB%8F%99"
+  },
+  {
+    "cafe_id": 49,
+    "name": "묘몽",
+    "area": "연희동",
+    "styles": [
+      "아늑한·우드톤"
+    ],
+    "mood": "아늑한, 소파석",
+    "purposes": [
+      "디저트",
+      "대화"
+    ],
+    "menu": "제철과일 프렌치토스트, 딸기 그라니따",
+    "price": 7000,
+    "price_note": "7,000원 · 메뉴 정보 없음 (평균 디저트 가격으로 추정)",
+    "features": "소파석",
+    "address": "서울 서대문구 연희로 134",
+    "image": "images/49.jpg",
+    "style_guessed": false,
+    "map_url": "https://place.map.kakao.com/1891306678"
+  },
+  {
+    "cafe_id": 50,
+    "name": "카페 마",
+    "area": "연희동",
+    "styles": [
+      "아늑한·우드톤",
+      "클래식·유럽풍"
+    ],
+    "mood": "우드톤",
+    "purposes": [
+      "조용",
+      "디저트"
+    ],
+    "menu": "자허 토르테, 바바 오럼",
+    "price": 8000,
+    "price_note": "8,000원 · 카카오맵 메뉴 기준 (음료 가격으로 추정)",
+    "features": "11:30–19:00, 연중무휴",
+    "address": "서울 서대문구 연희로11가길 48-10",
+    "image": "images/50.jpg",
+    "style_guessed": false,
+    "map_url": "https://place.map.kakao.com/226087484"
+  },
+  {
+    "cafe_id": 51,
+    "name": "위스위츠아카이브",
+    "area": "연남동",
+    "styles": [
+      "아늑한·우드톤"
+    ],
+    "mood": "LP 리스닝, 차분한",
+    "purposes": [
+      "조용",
+      "디저트"
+    ],
+    "menu": "차, 시즌 디저트",
+    "price": 7500,
+    "price_note": "7,500원 · 카카오맵 메뉴 기준 (음료 가격으로 추정)",
+    "features": "LP 감상 공간, 소파석",
+    "address": "서울 마포구 동교로30길 9 1층",
+    "image": "images/51.jpg",
+    "style_guessed": false,
+    "map_url": "https://place.map.kakao.com/1561870679"
+  },
+  {
+    "cafe_id": 52,
+    "name": "르프레",
+    "area": "연남동",
+    "styles": [
+      "클래식·유럽풍"
+    ],
+    "mood": "파티세리",
+    "purposes": [
+      "디저트"
+    ],
+    "menu": "몽블랑, 과일 타르트",
+    "price": 7000,
+    "price_note": "7,000원 · 메뉴 정보 없음 (평균 디저트 가격으로 추정)",
+    "features": "프렌치 파티세리, 쇼케이스 디저트",
+    "address": "서울 마포구 연남로 73 1층 101호",
+    "image": "images/52.jpg",
+    "style_guessed": false,
+    "map_url": "https://place.map.kakao.com/1144084334"
+  },
+  {
+    "cafe_id": 53,
+    "name": "고미디저트",
+    "area": "연남동",
+    "styles": [
+      "통창·뷰"
+    ],
+    "mood": "화이트톤, 깔끔한",
+    "purposes": [
+      "디저트"
+    ],
+    "menu": "까눌레, 피낭시에",
+    "price": 4500,
+    "price_note": "4,500원 · 카카오맵 메뉴 기준 (디저트)",
+    "features": "구움과자 포장 인기",
+    "address": "서울 마포구 동교로38안길 11 1층",
+    "image": "images/53.jpg",
+    "style_guessed": false,
+    "map_url": "https://place.map.kakao.com/662580530"
+  },
+  {
+    "cafe_id": 54,
+    "name": "버터앤쉘터 연남점",
+    "area": "연남동",
+    "styles": [
+      "클래식·유럽풍",
+      "아늑한·우드톤"
+    ],
+    "mood": "중정, 유럽 골목",
+    "purposes": [
+      "대화",
+      "디저트"
+    ],
+    "menu": "조각 케이크, 크림 라떼",
+    "price": 7000,
+    "price_note": "7,000원 · 카카오맵 메뉴 기준 (음료 가격으로 추정)",
+    "features": "벽돌 중정 테라스, 통창 좌석",
+    "address": "서울 마포구 성미산로 170 102호",
+    "image": "images/54.jpg",
+    "style_guessed": false,
+    "map_url": "https://place.map.kakao.com/2133249478"
+  },
+  {
+    "cafe_id": 55,
+    "name": "프루티에",
+    "area": "연남동",
+    "styles": [
+      "통창·뷰"
+    ],
+    "mood": "화이트톤, 통창",
+    "purposes": [
+      "디저트",
+      "대화"
+    ],
+    "menu": "생과일 쇼트케이크",
+    "price": 3800,
+    "price_note": "3,800원 · 카카오맵 메뉴 기준 (디저트)",
+    "features": "과일 케이크 전문, 2층 통창",
+    "address": "서울 마포구 성미산로23길 10 2층",
+    "image": "images/55.jpg",
+    "style_guessed": false,
+    "map_url": "https://place.map.kakao.com/1850990815"
+  },
+  {
+    "cafe_id": 56,
+    "name": "어니스트팬케이크",
+    "area": "연남동",
+    "styles": [
+      "클래식·유럽풍",
+      "빈티지·레트로"
+    ],
+    "mood": "앤티크, 영국풍",
+    "purposes": [
+      "디저트",
+      "대화"
+    ],
+    "menu": "수플레 팬케이크, 레드벨벳 케이크",
+    "price": 14500,
+    "price_note": "14,500원 · 카카오맵 메뉴 기준 (디저트)",
+    "features": "앤티크 조명과 가구",
+    "address": "서울 마포구 동교로38안길 13 1층",
+    "image": "images/56.jpg",
+    "style_guessed": false,
+    "map_url": "https://place.map.kakao.com/633345241"
+  },
+  {
+    "cafe_id": 57,
+    "name": "올더어글리쿠키&트레몽",
+    "area": "홍대",
+    "styles": [
+      "파스텔·동화풍",
+      "키치·포토스팟"
+    ],
+    "mood": "동화 속 집",
+    "purposes": [
+      "사진",
+      "디저트"
+    ],
+    "menu": "르뱅 쿠키, 쿠키 샌드",
+    "price": 7000,
+    "price_note": "7,000원 · 메뉴 정보 없음 (평균 디저트 가격으로 추정)",
+    "features": "동화풍 2층 단독 건물",
+    "address": "서울 마포구 토정로 45 1-2층",
+    "image": "images/57.jpg",
+    "style_guessed": false,
+    "map_url": "https://place.map.kakao.com/201923295"
+  },
+  {
+    "cafe_id": 58,
+    "name": "킴스룸",
+    "area": "연희동",
+    "styles": [
+      "아늑한·우드톤",
+      "빈티지·레트로"
+    ],
+    "mood": "빈티지 오디오",
+    "purposes": [
+      "조용",
+      "디저트"
+    ],
+    "menu": "쿠키, 시즌 디저트",
+    "price": 7000,
+    "price_note": "7,000원 · 메뉴 정보 없음 (평균 디저트 가격으로 추정)",
+    "features": "빈티지 오디오와 꽃 장식, 2층 좌석",
+    "address": "서울 서대문구 연희로11가길 8-8 1-2층",
+    "image": "images/58.jpg",
+    "style_guessed": false,
+    "map_url": "https://place.map.kakao.com/884425270"
+  },
+  {
+    "cafe_id": 59,
+    "name": "킷사카라수",
+    "area": "연희동",
+    "styles": [
+      "동양풍",
+      "빈티지·레트로"
+    ],
+    "mood": "일본 킷사텐",
+    "purposes": [
+      "조용",
+      "디저트"
+    ],
+    "menu": "롤케이크, 푸딩",
+    "price": 5500,
+    "price_note": "5,500원 · 카카오맵 메뉴 기준 (디저트)",
+    "features": "일본 킷사텐 감성 지하 공간",
+    "address": "서울 서대문구 연희맛로 7-17 지층",
+    "image": "images/59.jpg",
+    "style_guessed": false,
+    "map_url": "https://place.map.kakao.com/1249006140"
+  },
+  {
+    "cafe_id": 60,
+    "name": "미묘",
+    "area": "연희동",
+    "styles": [
+      "통창·뷰"
+    ],
+    "mood": "미니멀, 차분한",
+    "purposes": [
+      "디저트",
+      "조용"
+    ],
+    "menu": "우유 빙수",
+    "price": 18000,
+    "price_note": "18,000원 · 카카오맵 메뉴 기준 (디저트)",
+    "features": "빙수 전문, 통창 매장",
+    "address": "서울 서대문구 연희로11길 41 1층 105호",
+    "image": "images/60.jpg",
+    "style_guessed": false,
+    "map_url": "https://place.map.kakao.com/8785694"
+  },
+  {
+    "cafe_id": 61,
+    "name": "환상소설집",
+    "area": "연희동",
+    "styles": [
+      "빈티지·레트로",
+      "아늑한·우드톤"
+    ],
+    "mood": "북카페, 책방",
+    "purposes": [
+      "조용",
+      "작업"
+    ],
+    "menu": "티, 수제 양과자",
+    "price": 7000,
+    "price_note": "7,000원 · 메뉴 정보 없음 (평균 디저트 가격으로 추정)",
+    "features": "소설책 큐레이션 북카페",
+    "address": "서울 서대문구 증가로 49-1 1층",
+    "image": "images/61.jpg",
+    "style_guessed": false,
+    "map_url": "https://place.map.kakao.com/754548015"
+  },
+  {
+    "cafe_id": 62,
+    "name": "보연희",
+    "area": "연희동",
+    "styles": [
+      "아늑한·우드톤"
+    ],
+    "mood": "우드톤, 차분한",
+    "purposes": [
+      "디저트",
+      "대화"
+    ],
+    "menu": "딸기 쇼트케이크, 크레이프 케이크",
+    "price": 7500,
+    "price_note": "7,500원 · 카카오맵 메뉴 기준 (음료 가격으로 추정)",
+    "features": "케이크 쇼케이스, 2층 매장",
+    "address": "서울 서대문구 연희맛로 17-63 2층",
+    "image": "images/62.jpg",
+    "style_guessed": false,
+    "map_url": "https://place.map.kakao.com/1701450327"
+  },
+  {
+    "cafe_id": 63,
+    "name": "하트온케이크 연남점",
+    "area": "연남동",
+    "styles": [
+      "캐릭터·테마",
+      "키치·포토스팟"
+    ],
+    "mood": "키치, 컨셉 케이크",
+    "purposes": [
+      "사진",
+      "디저트"
+    ],
+    "menu": "리얼 모형 케이크, 레터링 케이크",
+    "price": 15000,
+    "price_note": "15,000원 · 카카오맵 메뉴 기준 (디저트)",
+    "features": "동물 모양 이색 케이크",
+    "address": "서울 마포구 연희로1길 7 1층 102호",
+    "image": "images/63.jpg",
+    "style_guessed": false,
+    "map_url": "https://place.map.kakao.com/1979951853"
+  },
+  {
+    "cafe_id": 64,
+    "name": "카시야",
+    "area": "연희동",
+    "styles": [
+      "동양풍"
+    ],
+    "mood": "일본 화과자점",
+    "purposes": [
+      "디저트"
+    ],
+    "menu": "과일 찹쌀떡, 화과자",
+    "price": 3500,
+    "price_note": "3,500원 · 카카오맵 메뉴 기준 (디저트)",
+    "features": "화과자 전문, 포장 위주",
+    "address": "서울 서대문구 연희로 117 1층 4호",
+    "image": "images/64.jpg",
+    "style_guessed": false,
+    "map_url": "https://place.map.kakao.com/709761092"
+  },
+  {
+    "cafe_id": 65,
+    "name": "비피엠파이엔타르트",
+    "area": "연희동",
+    "styles": [
+      "빈티지·레트로",
+      "아늑한·우드톤"
+    ],
+    "mood": "레트로, 아늑한",
+    "purposes": [
+      "디저트",
+      "대화"
+    ],
+    "menu": "파이, 타르트",
+    "price": 4000,
+    "price_note": "4,000원 · 카카오맵 메뉴 기준 (디저트)",
+    "features": "파이·타르트 전문",
+    "address": "서울 서대문구 연희로10길 19 1층",
+    "image": "images/65.jpg",
+    "style_guessed": false,
+    "map_url": "https://place.map.kakao.com/1529562776"
+  },
+  {
+    "cafe_id": 66,
+    "name": "오츠커피 연남",
+    "area": "연남동",
+    "styles": [
+      "아늑한·우드톤"
+    ],
+    "mood": "우드톤, 차분한",
+    "purposes": [
+      "디저트",
+      "작업",
+      "대화"
+    ],
+    "menu": "시그니처 커피, 구움과자",
+    "price": 7000,
+    "price_note": "7,000원 · 메뉴 정보 없음 (평균 디저트 가격으로 추정)",
+    "features": "2층 단독 건물, 넓은 테이블",
+    "address": "서울 마포구 성미산로29길 29-8 1층",
+    "image": "images/66.jpg",
+    "style_guessed": false,
+    "map_url": "https://place.map.kakao.com/1538070005"
+  },
+  {
+    "cafe_id": 67,
+    "name": "더레어 연남본점",
+    "area": "연남동",
+    "styles": [
+      "통창·뷰",
+      "키치·포토스팟"
+    ],
+    "mood": "화이트톤, 모던",
+    "purposes": [
+      "디저트",
+      "대화"
+    ],
+    "menu": "마카롱, 쿠키 세트",
+    "price": 3500,
+    "price_note": "3,500원 · 카카오맵 메뉴 기준 (디저트)",
+    "features": "디저트 쇼케이스, 1-2층 넓은 매장",
+    "address": "서울 마포구 동교로 269 1-2층",
+    "image": "images/67.jpg",
+    "style_guessed": false,
+    "map_url": "https://place.map.kakao.com/327730309"
+  },
+  {
+    "cafe_id": 68,
+    "name": "모닝캄커피랩 연남점",
+    "area": "연남동",
+    "styles": [
+      "아늑한·우드톤"
+    ],
+    "mood": "다크톤, 차분한",
+    "purposes": [
+      "디저트",
+      "작업",
+      "조용"
+    ],
+    "menu": "바스크 치즈케이크, 애플 크럼블",
+    "price": 7800,
+    "price_note": "7,800원 · 카카오맵 메뉴 기준 (디저트)",
+    "features": "지하와 1층 좌석, 조용한 분위기",
+    "address": "서울 마포구 성미산로 192 지하1층,1층",
+    "image": "images/68.jpg",
+    "style_guessed": false,
+    "map_url": "https://place.map.kakao.com/294762430"
+  },
+  {
+    "cafe_id": 69,
+    "name": "앤트러사이트 연희점",
+    "area": "연희동",
+    "styles": [
+      "통창·뷰",
+      "아늑한·우드톤"
+    ],
+    "mood": "통창, 우드톤",
+    "purposes": [
+      "디저트",
+      "작업",
+      "조용",
+      "대화"
+    ],
+    "menu": "푸딩, 핸드드립 커피",
+    "price": 7500,
+    "price_note": "7,500원 · 카카오맵 메뉴 기준 (디저트)",
+    "features": "긴 원목 테이블과 큰 창",
+    "address": "서울 서대문구 연희로 135 1-2층",
+    "image": "images/69.jpg",
+    "style_guessed": false,
+    "map_url": "https://place.map.kakao.com/445165609"
+  },
+  {
+    "cafe_id": 70,
+    "name": "프로토콜 연희",
+    "area": "연희동",
+    "styles": [
+      "통창·뷰"
+    ],
+    "mood": "미니멀, 통창",
+    "purposes": [
+      "디저트",
+      "작업",
+      "조용"
+    ],
+    "menu": "핸드드립 커피, 곁들임 디저트",
+    "price": 7000,
+    "price_note": "7,000원 · 카카오맵 메뉴 기준 (음료 가격으로 추정)",
+    "features": "2층 통창 좌석, 커피 바",
+    "address": "서울 서대문구 연희로 109 2층",
+    "image": "images/70.jpg",
+    "style_guessed": false,
+    "map_url": "https://place.map.kakao.com/33873746"
+  },
+  {
+    "cafe_id": 71,
+    "name": "비바보사",
+    "area": "연희동",
+    "styles": [
+      "통창·뷰",
+      "빈티지·레트로"
+    ],
+    "mood": "레트로, 통창",
+    "purposes": [
+      "디저트",
+      "대화",
+      "작업"
+    ],
+    "menu": "커피, 곁들임 디저트",
+    "price": 7300,
+    "price_note": "7,300원 · 카카오맵 메뉴 기준 (음료 가격으로 추정)",
+    "features": "2층 통창 바 좌석",
+    "address": "서울 서대문구 동교로 296 2층",
+    "image": "images/71.jpg",
+    "style_guessed": false,
+    "map_url": "https://place.map.kakao.com/182374697"
+  },
+  {
+    "cafe_id": 72,
+    "name": "로우키 연희점",
+    "area": "연희동",
+    "styles": [
+      "아늑한·우드톤",
+      "클래식·유럽풍"
+    ],
+    "mood": "우드톤, 클래식",
+    "purposes": [
+      "디저트",
+      "작업",
+      "대화"
+    ],
+    "menu": "커피, 구움과자",
+    "price": 7000,
+    "price_note": "7,000원 · 카카오맵 메뉴 기준 (음료 가격으로 추정)",
+    "features": "마당이 있는 주택 개조 매장",
+    "address": "서울 서대문구 연희로11가길 42 C동",
+    "image": "images/72.jpg",
+    "style_guessed": false,
+    "map_url": "https://place.map.kakao.com/1843402878"
+  },
+  {
+    "cafe_id": 73,
+    "name": "낙랑파라 커피하우스",
+    "area": "연남동",
+    "styles": [
+      "빈티지·레트로",
+      "클래식·유럽풍"
+    ],
+    "mood": "레트로 커피하우스",
+    "purposes": [
+      "디저트",
+      "대화"
+    ],
+    "menu": "조각 케이크, 구움과자",
+    "price": 7500,
+    "price_note": "7,500원 · 카카오맵 메뉴 기준 (음료 가격으로 추정)",
+    "features": "통창 테라스, 클래식 인테리어",
+    "address": "서울 마포구 성미산로 153 1층",
+    "image": "images/73.jpg",
+    "style_guessed": false,
+    "map_url": "https://place.map.kakao.com/1586203898"
+  },
+  {
+    "cafe_id": 74,
+    "name": "카바르나프라하",
+    "area": "연희동",
+    "styles": [
+      "클래식·유럽풍",
+      "빈티지·레트로"
+    ],
+    "mood": "체코 감성, 앤티크",
+    "purposes": [
+      "디저트",
+      "대화"
+    ],
+    "menu": "브런치, 디저트",
+    "price": 8000,
+    "price_note": "8,000원 · 카카오맵 메뉴 기준 (디저트)",
+    "features": "체크무늬 바닥과 앤티크 소품",
+    "address": "서울 서대문구 연희로16길 7-9 1층 102호",
+    "image": "images/74.jpg",
+    "style_guessed": false,
+    "map_url": "https://place.map.kakao.com/1829849240"
+  },
+  {
+    "cafe_id": 75,
+    "name": "밀리우하우스",
+    "area": "연남동",
+    "styles": [
+      "클래식·유럽풍",
+      "빈티지·레트로"
+    ],
+    "mood": "유럽 주택, 앤티크",
+    "purposes": [
+      "사진",
+      "대화"
+    ],
+    "menu": "커피, 디저트",
+    "price": 7500,
+    "price_note": "7,500원 · 카카오맵 메뉴 기준 (음료 가격으로 추정)",
+    "features": "앤티크 가구와 초록 차양 외관",
+    "address": "서울 마포구 동교로30길 17 지하1층,1층",
+    "image": "images/75.jpg",
+    "style_guessed": false,
+    "map_url": "https://place.map.kakao.com/1765058691"
+  },
+  {
+    "cafe_id": 76,
+    "name": "달콤한거짓말",
+    "area": "홍대",
+    "styles": [
+      "빈티지·레트로"
+    ],
+    "mood": "아트, 아늑한",
+    "purposes": [
+      "디저트",
+      "대화"
+    ],
+    "menu": "수제 조각 케이크",
+    "price": 11900,
+    "price_note": "11,900원 · 카카오맵 메뉴 기준 (디저트)",
+    "features": "1-2층 매장, 그림 소품",
+    "address": "서울 마포구 독막로 61-4 1-2층",
+    "image": "images/76.jpg",
+    "style_guessed": false,
+    "map_url": "https://place.map.kakao.com/14565564"
+  },
+  {
+    "cafe_id": 77,
+    "name": "금옥당 서교점",
+    "area": "홍대",
+    "styles": [
+      "동양풍"
+    ],
+    "mood": "전통 디저트",
+    "purposes": [
+      "디저트",
+      "대화"
+    ],
+    "menu": "양갱, 딸기 빙수",
+    "price": 4300,
+    "price_note": "4,300원 · 카카오맵 메뉴 기준 (디저트)",
+    "features": "전통 양갱 선물 세트",
+    "address": "서울 마포구 어울마당로 39 1층",
+    "image": "images/77.jpg",
+    "style_guessed": false,
+    "map_url": "https://place.map.kakao.com/1873235516"
+  },
+  {
+    "cafe_id": 78,
+    "name": "베니케이크",
+    "area": "홍대",
+    "styles": [
+      "파스텔·동화풍",
+      "캐릭터·테마"
+    ],
+    "mood": "파스텔, 인형 소품",
+    "purposes": [
+      "사진",
+      "디저트"
+    ],
+    "menu": "레터링 케이크, 조각 케이크",
+    "price": 8200,
+    "price_note": "8,200원 · 카카오맵 메뉴 기준 (디저트)",
+    "features": "인형 소품, 아기자기한 테이블",
+    "address": "서울 마포구 독막로15길 17 1층",
+    "image": "images/78.jpg",
+    "style_guessed": false,
+    "map_url": "https://place.map.kakao.com/304942288"
+  },
+  {
+    "cafe_id": 79,
+    "name": "라포레스타",
+    "area": "홍대",
+    "styles": [
+      "클래식·유럽풍"
+    ],
+    "mood": "클래식, 차분한",
+    "purposes": [
+      "디저트",
+      "조용"
+    ],
+    "menu": "퐁당 쇼콜라, 티라미수",
+    "price": 7500,
+    "price_note": "7,500원 · 카카오맵 메뉴 기준 (음료 가격으로 추정)",
+    "features": "지하 매장, 클래식 가구",
+    "address": "서울 마포구 신촌로6길 23 지하1층",
+    "image": "images/79.jpg",
+    "style_guessed": false,
+    "map_url": "https://place.map.kakao.com/704751459"
+  }
+]
