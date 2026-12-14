@@ -1,0 +1,8 @@
+# 비밀번호가 들어 있는 파일은 올리지 않기
+mongo_config.py
+# 실행 기록, 캐시
+*.log
+__pycache__/
+.DS_Store
+# 데모 영상 (용량 큼)
+*.mp4
